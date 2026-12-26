@@ -31,7 +31,8 @@ export function TopBar({
         onClick={() => onTabChange('restaurants')}
         className="font-display text-lg font-extrabold tracking-tight text-[#1A1D21] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F6B5B] rounded"
       >
-        NEAREST FOUNDER
+        NEAREST FOUNDER<img src="/logo.png" alt="Nearest FounderLogo" class Name="h-8 w-8 rounded-md object-contain" />
+        
       </button>
 
       {/* Zone 2: Clean single-line navigation links */}
