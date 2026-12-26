@@ -1,0 +1,6 @@
+{
+  "name": "NearSpot",
+  "description": "Find the nearest restaurants, meal and takeaway spots, and lodging with live maps, distance sorting, and turn-by-turn directions.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
